@@ -1502,121 +1502,41 @@
     // 8. Funnels
     const funnelsContainer = document.getElementById('home-funnels');
     if (funnelsContainer) {
+      const funnelsSec = funnelsContainer.closest('section');
       if (is2028) {
+        if (funnelsSec) funnelsSec.classList.add('hidden');
+      } else {
+        if (funnelsSec) funnelsSec.classList.remove('hidden');
         funnelsContainer.innerHTML = `
           <figure class="flex flex-col border-t border-line pt-4">
             <figcaption class="flex items-baseline justify-between gap-4">
-              <a class="font-display text-[22px] tracking-[-0.02em] hover:underline text-fg" href="/companies/company.html?slug=barclays&batch=2028">Barclays</a>
-              <span class="label num text-muted">25 offers (16 int + 9 dev)</span>
+              <a class="font-display text-[22px] tracking-[-0.02em] hover:underline text-fg" href="/companies/company.html?slug=phonepe">PhonePe</a>
+              <span class="label num text-muted">6 SDE Offers</span>
             </figcaption>
             <ol class="mt-4 grid gap-2">
               <li class="grid grid-cols-[8.5rem_1fr_3.5rem] items-center gap-3 text-[13px]">
                 <span class="truncate text-muted">Online Assessment</span>
                 <span class="h-2.5"><span class="block h-full rounded-[2px]" style="width:100%;background:var(--color-line-strong)"></span></span>
-                <span class="num text-right text-muted">240</span>
+                <span class="num text-right text-muted">310</span>
               </li>
               <li class="grid grid-cols-[8.5rem_1fr_3.5rem] items-center gap-3 text-[13px]">
                 <span class="truncate text-muted">Technical Round 1</span>
-                <span class="h-2.5"><span class="block h-full rounded-[2px]" style="width:29%;background:var(--color-line-strong)"></span></span>
-                <span class="num text-right text-muted">70</span>
+                <span class="h-2.5"><span class="block h-full rounded-[2px]" style="width:8.4%;background:var(--color-line-strong)"></span></span>
+                <span class="num text-right text-muted">26</span>
               </li>
               <li class="grid grid-cols-[8.5rem_1fr_3.5rem] items-center gap-3 text-[13px]">
-                <span class="truncate text-muted">Final Interview</span>
-                <span class="h-2.5"><span class="block h-full rounded-[2px]" style="width:16%;background:var(--color-line-strong)"></span></span>
-                <span class="num text-right text-muted">40</span>
+                <span class="truncate text-muted">Technical Round 2</span>
+                <span class="h-2.5"><span class="block h-full rounded-[2px]" style="width:5.2%;background:var(--color-line-strong)"></span></span>
+                <span class="num text-right text-muted">16</span>
+              </li>
+              <li class="grid grid-cols-[8.5rem_1fr_3.5rem] items-center gap-3 text-[13px]">
+                <span class="truncate text-muted">Hiring Manager</span>
+                <span class="h-2.5"><span class="block h-full rounded-[2px]" style="width:2.9%;background:var(--color-line-strong)"></span></span>
+                <span class="num text-right text-muted">9</span>
               </li>
               <li class="grid grid-cols-[8.5rem_1fr_3.5rem] items-center gap-3 text-[13px]">
                 <span class="truncate text-fg font-medium">Offers Extended</span>
-                <span class="h-2.5"><span class="block h-full rounded-[2px]" style="width:10.4%;background:var(--color-fulltime)"></span></span>
-                <span class="num text-right text-fg font-bold">25</span>
-              </li>
-            </ol>
-          </figure>
-
-          <figure class="flex flex-col border-t border-line pt-4">
-            <figcaption class="flex items-baseline justify-between gap-4">
-              <a class="font-display text-[22px] tracking-[-0.02em] hover:underline text-fg" href="/companies/company.html?slug=mastercard&batch=2028">Mastercard</a>
-              <span class="label num text-muted">9 offers</span>
-            </figcaption>
-            <ol class="mt-4 grid gap-2">
-              <li class="grid grid-cols-[8.5rem_1fr_3.5rem] items-center gap-3 text-[13px]">
-                <span class="truncate text-muted">Coding Assessment</span>
-                <span class="h-2.5"><span class="block h-full rounded-[2px]" style="width:100%;background:var(--color-line-strong)"></span></span>
-                <span class="num text-right text-muted">180</span>
-              </li>
-              <li class="grid grid-cols-[8.5rem_1fr_3.5rem] items-center gap-3 text-[13px]">
-                <span class="truncate text-muted">Technical Interview</span>
-                <span class="h-2.5"><span class="block h-full rounded-[2px]" style="width:19%;background:var(--color-line-strong)"></span></span>
-                <span class="num text-right text-muted">35</span>
-              </li>
-              <li class="grid grid-cols-[8.5rem_1fr_3.5rem] items-center gap-3 text-[13px]">
-                <span class="truncate text-muted">Final HR</span>
-                <span class="h-2.5"><span class="block h-full rounded-[2px]" style="width:8%;background:var(--color-line-strong)"></span></span>
-                <span class="num text-right text-muted">15</span>
-              </li>
-              <li class="grid grid-cols-[8.5rem_1fr_3.5rem] items-center gap-3 text-[13px]">
-                <span class="truncate text-fg font-medium">Selected Interns</span>
-                <span class="h-2.5"><span class="block h-full rounded-[2px]" style="width:5%;background:var(--color-intern)"></span></span>
-                <span class="num text-right text-fg font-bold">9</span>
-              </li>
-            </ol>
-          </figure>
-
-          <figure class="flex flex-col border-t border-line pt-4 col-span-2 md:col-span-1">
-            <figcaption class="flex items-baseline justify-between gap-4">
-              <a class="font-display text-[22px] tracking-[-0.02em] hover:underline text-fg" href="/companies/company.html?slug=general-mills&batch=2028">General Mills</a>
-              <span class="label num text-muted">6 offers</span>
-            </figcaption>
-            <ol class="mt-4 grid gap-2">
-              <li class="grid grid-cols-[8.5rem_1fr_3.5rem] items-center gap-3 text-[13px]">
-                <span class="truncate text-muted">Aptitude & Coding</span>
-                <span class="h-2.5"><span class="block h-full rounded-[2px]" style="width:100%;background:var(--color-line-strong)"></span></span>
-                <span class="num text-right text-muted">140</span>
-              </li>
-              <li class="grid grid-cols-[8.5rem_1fr_3.5rem] items-center gap-3 text-[13px]">
-                <span class="truncate text-muted">Technical Round</span>
-                <span class="h-2.5"><span class="block h-full rounded-[2px]" style="width:20%;background:var(--color-line-strong)"></span></span>
-                <span class="num text-right text-muted">28</span>
-              </li>
-              <li class="grid grid-cols-[8.5rem_1fr_3.5rem] items-center gap-3 text-[13px]">
-                <span class="truncate text-muted">Management Round</span>
-                <span class="h-2.5"><span class="block h-full rounded-[2px]" style="width:9%;background:var(--color-line-strong)"></span></span>
-                <span class="num text-right text-muted">12</span>
-              </li>
-              <li class="grid grid-cols-[8.5rem_1fr_3.5rem] items-center gap-3 text-[13px]">
-                <span class="truncate text-fg font-medium">Offers</span>
-                <span class="h-2.5"><span class="block h-full rounded-[2px]" style="width:4.2%;background:var(--color-intern)"></span></span>
-                <span class="num text-right text-fg font-bold">6</span>
-              </li>
-            </ol>
-          </figure>
-        `;
-      } else {
-        funnelsContainer.innerHTML = `
-          <figure class="flex flex-col border-t border-line pt-4">
-            <figcaption class="flex items-baseline justify-between gap-4">
-              <a class="font-display text-[22px] tracking-[-0.02em] hover:underline text-fg" href="/companies/company.html?slug=phonepe">PhonePe</a>
-              <span class="label num text-muted">1 in 30 (6 SDEs)</span>
-            </figcaption>
-            <ol class="mt-4 grid gap-2">
-              <li class="grid grid-cols-[8.5rem_1fr_3.5rem] items-center gap-3 text-[13px]">
-                <span class="truncate text-muted">Shortlisted for test</span>
-                <span class="h-2.5"><span class="block h-full rounded-[2px]" style="width:100%;background:var(--color-line-strong)"></span></span>
-                <span class="num text-right text-muted">180</span>
-              </li>
-              <li class="grid grid-cols-[8.5rem_1fr_3.5rem] items-center gap-3 text-[13px]">
-                <span class="truncate text-muted">Technical Round 1</span>
-                <span class="h-2.5"><span class="block h-full rounded-[2px]" style="width:25%;background:var(--color-line-strong)"></span></span>
-                <span class="num text-right text-muted">45</span>
-              </li>
-              <li class="grid grid-cols-[8.5rem_1fr_3.5rem] items-center gap-3 text-[13px]">
-                <span class="truncate text-muted">Final Interview</span>
-                <span class="h-2.5"><span class="block h-full rounded-[2px]" style="width:8%;background:var(--color-line-strong)"></span></span>
-                <span class="num text-right text-muted">15</span>
-              </li>
-              <li class="grid grid-cols-[8.5rem_1fr_3.5rem] items-center gap-3 text-[13px]">
-                <span class="truncate text-fg font-medium">Selected</span>
-                <span class="h-2.5"><span class="block h-full rounded-[2px]" style="width:3.3%;background:var(--color-ppo)"></span></span>
+                <span class="h-2.5"><span class="block h-full rounded-[2px]" style="width:1.9%;background:var(--color-ppo)"></span></span>
                 <span class="num text-right text-fg font-bold">6</span>
               </li>
             </ol>
@@ -1625,28 +1545,28 @@
           <figure class="flex flex-col border-t border-line pt-4">
             <figcaption class="flex items-baseline justify-between gap-4">
               <a class="font-display text-[22px] tracking-[-0.02em] hover:underline text-fg" href="/companies/company.html?slug=jpmc">JPMorgan Chase</a>
-              <span class="label num text-muted">31 selections across 5 tracks</span>
+              <span class="label num text-muted">10 SE Offers (31 Total)</span>
             </figcaption>
             <ol class="mt-4 grid gap-2">
               <li class="grid grid-cols-[8.5rem_1fr_3.5rem] items-center gap-3 text-[13px]">
-                <span class="truncate text-muted">Applied / Resume</span>
-                <span class="h-2.5"><span class="block h-full rounded-[2px]" style="width:100%;background:var(--color-line-strong)"></span></span>
-                <span class="num text-right text-muted">300+</span>
-              </li>
-              <li class="grid grid-cols-[8.5rem_1fr_3.5rem] items-center gap-3 text-[13px]">
                 <span class="truncate text-muted">Online Assessment</span>
-                <span class="h-2.5"><span class="block h-full rounded-[2px]" style="width:40%;background:var(--color-line-strong)"></span></span>
+                <span class="h-2.5"><span class="block h-full rounded-[2px]" style="width:100%;background:var(--color-line-strong)"></span></span>
                 <span class="num text-right text-muted">122</span>
               </li>
               <li class="grid grid-cols-[8.5rem_1fr_3.5rem] items-center gap-3 text-[13px]">
-                <span class="truncate text-muted">Technical Rounds</span>
-                <span class="h-2.5"><span class="block h-full rounded-[2px]" style="width:20%;background:var(--color-line-strong)"></span></span>
-                <span class="num text-right text-muted">61</span>
+                <span class="truncate text-muted">Technical Round 1</span>
+                <span class="h-2.5"><span class="block h-full rounded-[2px]" style="width:26.2%;background:var(--color-line-strong)"></span></span>
+                <span class="num text-right text-muted">32</span>
+              </li>
+              <li class="grid grid-cols-[8.5rem_1fr_3.5rem] items-center gap-3 text-[13px]">
+                <span class="truncate text-muted">Technical Round 2</span>
+                <span class="h-2.5"><span class="block h-full rounded-[2px]" style="width:13.1%;background:var(--color-line-strong)"></span></span>
+                <span class="num text-right text-muted">16</span>
               </li>
               <li class="grid grid-cols-[8.5rem_1fr_3.5rem] items-center gap-3 text-[13px]">
                 <span class="truncate text-fg font-medium">Offers Extended</span>
-                <span class="h-2.5"><span class="block h-full rounded-[2px]" style="width:10.3%;background:var(--color-fulltime)"></span></span>
-                <span class="num text-right text-fg font-bold">31</span>
+                <span class="h-2.5"><span class="block h-full rounded-[2px]" style="width:8.2%;background:var(--color-fulltime)"></span></span>
+                <span class="num text-right text-fg font-bold">10</span>
               </li>
             </ol>
           </figure>
@@ -1654,28 +1574,28 @@
           <figure class="flex flex-col border-t border-line pt-4 col-span-2 md:col-span-1">
             <figcaption class="flex items-baseline justify-between gap-4">
               <a class="font-display text-[22px] tracking-[-0.02em] hover:underline text-fg" href="/companies/company.html?slug=barclays">Barclays</a>
-              <span class="label num text-muted">28 offers</span>
+              <span class="label num text-muted">12 Offers (Track 1)</span>
             </figcaption>
             <ol class="mt-4 grid gap-2">
               <li class="grid grid-cols-[8.5rem_1fr_3.5rem] items-center gap-3 text-[13px]">
                 <span class="truncate text-muted">Online Assessment</span>
                 <span class="h-2.5"><span class="block h-full rounded-[2px]" style="width:100%;background:var(--color-line-strong)"></span></span>
-                <span class="num text-right text-muted">220</span>
+                <span class="num text-right text-muted">130</span>
               </li>
               <li class="grid grid-cols-[8.5rem_1fr_3.5rem] items-center gap-3 text-[13px]">
-                <span class="truncate text-muted">Technical Round</span>
-                <span class="h-2.5"><span class="block h-full rounded-[2px]" style="width:34%;background:var(--color-line-strong)"></span></span>
-                <span class="num text-right text-muted">75</span>
+                <span class="truncate text-muted">Technical Interview</span>
+                <span class="h-2.5"><span class="block h-full rounded-[2px]" style="width:23.1%;background:var(--color-line-strong)"></span></span>
+                <span class="num text-right text-muted">30</span>
               </li>
               <li class="grid grid-cols-[8.5rem_1fr_3.5rem] items-center gap-3 text-[13px]">
-                <span class="truncate text-muted">HR / Behavioral</span>
-                <span class="h-2.5"><span class="block h-full rounded-[2px]" style="width:19%;background:var(--color-line-strong)"></span></span>
-                <span class="num text-right text-muted">42</span>
+                <span class="truncate text-muted">Techno-HR Round</span>
+                <span class="h-2.5"><span class="block h-full rounded-[2px]" style="width:13.8%;background:var(--color-line-strong)"></span></span>
+                <span class="num text-right text-muted">18</span>
               </li>
               <li class="grid grid-cols-[8.5rem_1fr_3.5rem] items-center gap-3 text-[13px]">
-                <span class="truncate text-fg font-medium">Placed (Dev + Intern)</span>
-                <span class="h-2.5"><span class="block h-full rounded-[2px]" style="width:12.7%;background:var(--color-intern)"></span></span>
-                <span class="num text-right text-fg font-bold">28</span>
+                <span class="truncate text-fg font-medium">Offers Extended</span>
+                <span class="h-2.5"><span class="block h-full rounded-[2px]" style="width:9.2%;background:var(--color-intern)"></span></span>
+                <span class="num text-right text-fg font-bold">12</span>
               </li>
             </ol>
           </figure>

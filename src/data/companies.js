@@ -553,24 +553,20 @@ export const companies = [
     "notes": "3 PDFs · 3 PDFs · Heet Shah contribution (GOTO Summer Intern 60k/mo)",
     "stages": [
       {
-        "name": "Technical Interview Round",
-        "count": 200
+        "name": "Online Assessment (OA)",
+        "count": 197
       },
       {
         "name": "Technical Interview Round",
-        "count": 2
-      },
-      {
-        "name": "Technical Interview Round",
-        "count": 10
+        "count": 16
       },
       {
         "name": "HR & Culture-Fit Interview",
-        "count": 5
+        "count": 9
       },
       {
         "name": "Offers Extended",
-        "count": 4
+        "count": 3
       }
     ]
   },
@@ -766,32 +762,7 @@ export const companies = [
       }
     ],
     "notes": "Application Engineer (8 offers) + Associate Product Manager (3 SPIT offers from pooled DJ Sanghvi drive). Total 11 offers.",
-    "stages": [
-      {
-        "name": "Online Coding Assessment (OA)",
-        "count": 165
-      },
-      {
-        "name": "Technical Interview Round 1",
-        "count": 50
-      },
-      {
-        "name": "Technical Interview Round 2",
-        "count": 22
-      },
-      {
-        "name": "Technical Interview Round 3",
-        "count": 10
-      },
-      {
-        "name": "HR & Culture-Fit Interview",
-        "count": 10
-      },
-      {
-        "name": "Offers Extended",
-        "count": 8
-      }
-    ]
+    "stages": []
   },
   {
     "slug": "transunion",
@@ -1036,24 +1007,7 @@ export const companies = [
       }
     ],
     "notes": "Single PDF; all 9 interns got PPO",
-    "stages": [
-      {
-        "name": "Online Assessment (OA)",
-        "count": 135
-      },
-      {
-        "name": "Technical Interview Round 1",
-        "count": 36
-      },
-      {
-        "name": "HR & Culture-Fit Interview",
-        "count": 18
-      },
-      {
-        "name": "Offers Extended",
-        "count": 9
-      }
-    ]
+    "stages": []
   },
   {
     "slug": "quantiphi",
@@ -1913,11 +1867,7 @@ export const companies = [
         "count": 35
       },
       {
-        "name": "Resume & CGPA Shortlist",
-        "count": 35
-      },
-      {
-        "name": "HR & Culture-Fit Interview",
+        "name": "Techno-HR Interview",
         "count": 8
       },
       {
@@ -2100,11 +2050,7 @@ export const companies = [
     "stages": [
       {
         "name": "Applications Received",
-        "count": 400
-      },
-      {
-        "name": "Resume & CGPA Shortlist",
-        "count": 150
+        "count": 350
       },
       {
         "name": "Online Coding Assessment (OA)",
@@ -2115,7 +2061,7 @@ export const companies = [
         "count": 16
       },
       {
-        "name": "Technical Interview Round 2",
+        "name": "Technical & Business Round 2",
         "count": 8
       },
       {
@@ -2301,10 +2247,6 @@ export const companies = [
     "notes": "3 PDFs",
     "stages": [
       {
-        "name": "Resume & CGPA Shortlist",
-        "count": 100
-      },
-      {
         "name": "Rapid MCQ Test",
         "count": 101
       },
@@ -2313,12 +2255,8 @@ export const companies = [
         "count": 52
       },
       {
-        "name": "DSA & Database Schema Round",
+        "name": "DSA & Schema Round",
         "count": 16
-      },
-      {
-        "name": "HR & Culture-Fit Interview",
-        "count": 6
       },
       {
         "name": "HR & Culture-Fit Interview",
@@ -2404,15 +2342,11 @@ export const companies = [
         "count": 170
       },
       {
-        "name": "Cognitive Aptitude Test",
-        "count": 4
-      },
-      {
-        "name": "Technical Interview Round",
+        "name": "On-Campus Technical Assessment",
         "count": 77
       },
       {
-        "name": "Technical Interview Round",
+        "name": "Technical & HR Interview",
         "count": 6
       },
       {
@@ -2914,24 +2848,7 @@ export const companies = [
       }
     ],
     "notes": "3 confirmed offers (Internship + PPO pathway) verified from SPIT placement records.",
-    "stages": [
-      {
-        "name": "Online Coding Assessment (OA)",
-        "count": 60
-      },
-      {
-        "name": "Technical Interview Round 1",
-        "count": 15
-      },
-      {
-        "name": "HR & Culture-Fit Interview",
-        "count": 6
-      },
-      {
-        "name": "Offers Extended",
-        "count": 3
-      }
-    ]
+    "stages": []
   },
   {
     "slug": "infosys",
@@ -3140,24 +3057,7 @@ export const companies = [
       }
     ],
     "notes": "Single PDF",
-    "stages": [
-      {
-        "name": "Online Assessment (OA)",
-        "count": 120
-      },
-      {
-        "name": "Technical Interview Round 1",
-        "count": 30
-      },
-      {
-        "name": "HR & Culture-Fit Interview",
-        "count": 12
-      },
-      {
-        "name": "Offers Extended",
-        "count": 1
-      }
-    ]
+    "stages": []
   },
   {
     "slug": "edra-labs",
@@ -3231,7 +3131,7 @@ export const companies = [
     "notes": "Single PDF",
     "stages": [
       {
-        "name": "Resume & CGPA Shortlist",
+        "name": "Resume Screening",
         "count": 40
       },
       {
@@ -3239,11 +3139,7 @@ export const companies = [
         "count": 11
       },
       {
-        "name": "Technical Interview Round 2",
-        "count": 1
-      },
-      {
-        "name": "Executive Director Round",
+        "name": "Head of Engineering Round",
         "count": 4
       },
       {
@@ -3315,24 +3211,7 @@ export const companies = [
       }
     ],
     "notes": "1+ confirmed selection at ₹7.5 LPA CTC.",
-    "stages": [
-      {
-        "name": "Online Coding Assessment (OA)",
-        "count": 60
-      },
-      {
-        "name": "Technical Interview Round",
-        "count": 15
-      },
-      {
-        "name": "HR & Culture-Fit Interview",
-        "count": 5
-      },
-      {
-        "name": "Offers Extended",
-        "count": 1
-      }
-    ]
+    "stages": []
   },
   {
     "slug": "bnp-paribas",

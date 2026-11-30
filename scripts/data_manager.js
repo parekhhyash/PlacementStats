@@ -104,12 +104,7 @@ function normalizeCompany(c) {
     status: c.status || `${totalOffers} confirmed offers`,
     roles,
     notes: c.notes || "Verified from SPIT placement cell records.",
-    stages: c.stages && c.stages.length > 0 ? c.stages : [
-      { name: "Online Coding Assessment (OA)", count: Math.max(totalOffers * 15, 100) },
-      { name: "Technical Interview Round 1", count: Math.max(totalOffers * 4, 30) },
-      { name: "HR & Culture-Fit Interview", count: Math.max(totalOffers * 2, 10) },
-      { name: "Offers Extended", count: totalOffers }
-    ]
+    stages: (c.stages && c.stages.length > 0) ? c.stages : []
   };
 
   return normalized;

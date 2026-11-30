@@ -40,24 +40,7 @@ export const companies2028 = [
       }
     ],
     "notes": "25 summer internship selections at ₹75,000/month stipend",
-    "stages": [
-      {
-        "name": "Online Coding Assessment",
-        "count": 240
-      },
-      {
-        "name": "Technical Interview Round 1",
-        "count": 70
-      },
-      {
-        "name": "Technical & Behavioral Round 2",
-        "count": 40
-      },
-      {
-        "name": "Offers Extended",
-        "count": 25
-      }
-    ]
+    "stages": []
   },
   {
     "slug": "mastercard",
@@ -97,24 +80,7 @@ export const companies2028 = [
       }
     ],
     "notes": "9 summer internship selections at ₹50,000/month stipend",
-    "stages": [
-      {
-        "name": "Online Aptitude & Coding Test",
-        "count": 180
-      },
-      {
-        "name": "Technical Interview",
-        "count": 35
-      },
-      {
-        "name": "Final HR Interview",
-        "count": 15
-      },
-      {
-        "name": "Offers Extended",
-        "count": 9
-      }
-    ]
+    "stages": []
   },
   {
     "slug": "general-mills",
@@ -154,24 +120,7 @@ export const companies2028 = [
       }
     ],
     "notes": "6 summer internship selections at ₹35,000/month stipend",
-    "stages": [
-      {
-        "name": "Online Assessment",
-        "count": 150
-      },
-      {
-        "name": "Technical Round",
-        "count": 28
-      },
-      {
-        "name": "Final Round",
-        "count": 12
-      },
-      {
-        "name": "Offers Extended",
-        "count": 6
-      }
-    ]
+    "stages": []
   },
   {
     "slug": "ibm",
@@ -211,24 +160,7 @@ export const companies2028 = [
       }
     ],
     "notes": "5 summer intern selections for Customer Success Engineer at ₹50,000/month stipend",
-    "stages": [
-      {
-        "name": "Cognitive & Aptitude Test",
-        "count": 160
-      },
-      {
-        "name": "Technical Interview",
-        "count": 25
-      },
-      {
-        "name": "Managerial Round",
-        "count": 10
-      },
-      {
-        "name": "Offers Extended",
-        "count": 5
-      }
-    ]
+    "stages": []
   },
   {
     "slug": "russell-investments",
@@ -268,23 +200,6 @@ export const companies2028 = [
       }
     ],
     "notes": "5 summer intern selections in Technology & Research at ₹60,000/month stipend",
-    "stages": [
-      {
-        "name": "Aptitude & Programming Test",
-        "count": 130
-      },
-      {
-        "name": "Technical Interview",
-        "count": 22
-      },
-      {
-        "name": "HR Interview",
-        "count": 10
-      },
-      {
-        "name": "Offers Extended",
-        "count": 5
-      }
-    ]
+    "stages": []
   }
 ];

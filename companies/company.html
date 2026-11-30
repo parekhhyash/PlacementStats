@@ -930,13 +930,17 @@
       // Funnel
       const funnelBarsEl = document.getElementById('company-funnel-bars');
       const funnelRawEl = document.getElementById('company-funnel-raw');
+      const funnelSec = funnelBarsEl?.closest('section');
 
       if (company.funnelRaw) {
         funnelRawEl.classList.remove('hidden');
         funnelRawEl.innerHTML = '<span class="text-muted font-semibold block mb-1">Process Trail:</span> ' + company.funnelRaw;
+      } else {
+        funnelRawEl.classList.add('hidden');
       }
 
       if (company.stages && company.stages.length > 0) {
+        if (funnelSec) funnelSec.classList.remove('hidden');
         const maxVal = company.stages[0].count || 100;
         funnelBarsEl.innerHTML = company.stages.map((s, idx) => {
           const pct = Math.max(Math.round((s.count / maxVal) * 100), 4);
@@ -953,10 +957,11 @@
             </div>
           `;
         }).join('');
+      } else if (company.funnelRaw) {
+        if (funnelSec) funnelSec.classList.remove('hidden');
+        funnelBarsEl.innerHTML = '<p class="text-[13px] text-muted italic py-1">Exact round-by-round candidate counts are pending documentation for this drive. Have verified numbers? <button type="button" onclick="document.getElementById(\'btn-open-company-submit-modal\')?.click()" class="text-intern hover:underline font-medium">Contribute details</button></p>';
       } else {
-        if (isNoDetails) {
-          funnelBarsEl.closest('section')?.classList.add('hidden');
-        }
+        if (funnelSec) funnelSec.classList.add('hidden');
       }
 
       // Modal Wiring
