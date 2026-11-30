@@ -202,15 +202,15 @@ export const companies2028 = [
     "status": "5 summer intern selections",
     "roles": [
       {
-        "title": "Global Sales Intern",
+        "title": "Customer Success Engineer",
         "type": "internship",
         "ctc": "—",
         "stipend": "₹50,000 / month",
         "count": 5,
-        "notes": "5 selections for Global Sales Internship at ₹50,000/month"
+        "notes": "5 selections for Customer Success Engineer internship at ₹50,000/month"
       }
     ],
-    "notes": "5 summer intern selections for Global Sales Intern at ₹50,000/month stipend",
+    "notes": "5 summer intern selections for Customer Success Engineer at ₹50,000/month stipend",
     "stages": [
       {
         "name": "Cognitive & Aptitude Test",

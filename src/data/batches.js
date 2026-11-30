@@ -149,7 +149,7 @@ export const timelineData2028 = {
       slug: "ibm",
       type: "internship",
       typeLabel: "Summer Internship",
-      role: "Global Sales Intern",
+      role: "Customer Success Engineer",
       offers: 5,
       pay: "Stipend ₹50,000/mo",
       status: "5 summer intern selections at ₹50,000/month"
@@ -215,8 +215,8 @@ export const updatesData2028 = [
     timestamp: "31 Oct 2026, 5:30 PM",
     company: "IBM",
     category: "Results",
-    title: "IBM selects 5 Global Sales Interns",
-    content: "5 students selected for Global Sales Internship at ₹50,000/month stipend.",
+    title: "IBM selects 5 Customer Success Engineers",
+    content: "5 students selected for Customer Success Engineer summer internship at ₹50,000/month stipend.",
     companySlug: "ibm",
     logo: "/logos/ibm.svg"
   },
@@ -291,10 +291,10 @@ export const recapData2028 = {
       slug: "ibm",
       logo: "/logos/ibm.svg",
       date: "31 Oct 2026",
-      headline: "5 Global Sales Interns",
+      headline: "5 Customer Success Engineers",
       pay: "₹50k / mo",
       type: "internship",
-      details: "5 selections for Global Sales Internship at ₹50,000/month stipend."
+      details: "5 selections for Customer Success Engineer internship at ₹50,000/month stipend."
     },
     {
       company: "Russell Investments",
@@ -346,8 +346,8 @@ export const recapData2028 = {
       logo: "/logos/general-mills.png",
       badge: "Enterprise Tech",
       stat: "11 Combined Offers",
-      subtitle: "Tech & Global Sales",
-      text: "General Mills (6 offers @ ₹35k/mo) and IBM (5 Global Sales offers @ ₹50k/mo) completed summer recruitment drives for the 2028 cohort.",
+      subtitle: "Tech & Systems",
+      text: "General Mills (6 offers @ ₹35k/mo) and IBM (5 Customer Success Engineer offers @ ₹50k/mo) completed summer recruitment drives for the 2028 cohort.",
       color: "var(--color-intern)"
     },
     {
