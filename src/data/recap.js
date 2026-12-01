@@ -30,10 +30,10 @@ export const recapData = {
       slug: "barclays",
       logo: "/logos/barclays.png",
       date: "15 Oct 2026",
-      headline: "12 Technology Graduate Developers",
+      headline: "12 Technology Graduate Developers + 14 Hack-O-Hire",
       pay: "CTC 15.05 LPA",
       type: "fulltime",
-      details: "12 graduate developers confirmed at ₹15.05 LPA, bringing Barclays' season total to 28 offers."
+      details: "12 graduate developers confirmed at ₹15.05 LPA plus 14 additional offers via Barclays Hack-O-Hire, bringing Barclays' season total to 42 offers."
     },
     {
       company: "Capgemini",
@@ -64,8 +64,8 @@ export const recapData = {
       title: "SPIT 2027 Season Highlights",
       subtitle: "Sardar Patel Institute of Technology",
       badge: "Overview",
-      stat: "268 Offers",
-      text: "Placement season for SPIT's Class of 2027 records 268 confirmed selections across 48 premier multinationals and engineering leaders.",
+      stat: "282 Offers",
+      text: "Placement season for SPIT's Class of 2027 records 282 confirmed selections across 48 premier multinationals and engineering leaders.",
       color: "var(--color-intern)"
     },
     {
@@ -95,10 +95,10 @@ export const recapData = {
       company: "Barclays",
       slug: "barclays",
       logo: "/logos/barclays.png",
-      badge: "Major Fintech Recruiter",
-      stat: "28 Offers",
-      subtitle: "Graduate & Summer Interns",
-      text: "Barclays extended 12 Technology Graduate Developer roles at ₹15.05 LPA and 16 Summer Internships at ₹75,000/month.",
+      badge: "Top Recruiter",
+      stat: "42 Offers",
+      subtitle: "Graduate, Interns & Hack-O-Hire",
+      text: "Barclays extended 12 Technology Graduate Developer roles at ₹15.05 LPA, 16 Summer Internships at ₹75,000/month, and 14 additional offers via Barclays Hack-O-Hire.",
       color: "var(--color-ppo)"
     },
     {

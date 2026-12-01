@@ -36,8 +36,8 @@ export const siteConfig = {
     totalCompanies: companies.length,
     studentsPlaced: companies.reduce((sum, c) => sum + (c.out?.students || 0), 0),
     totalBatchSize: 534, // 2023-24 admission batch: CE (266) + CSE (137) + EXTC (131) = 534 students
-    placementRate: "50.2%",
-    fulltimeOffersCount: 140,
+    placementRate: "52.8%",
+    fulltimeOffersCount: 154,
     internshipsCount: 114,
     ppoCount: 72,
     highestCTC: "₹33.0 LPA",

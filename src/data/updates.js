@@ -27,8 +27,8 @@ export const updatesData = [
     timestamp: "20 Oct 2026, 2:45 PM",
     company: "Barclays",
     category: "Results",
-    title: "Barclays concludes Graduate & Summer hiring with 28 offers",
-    content: "12 candidates selected as Technology Graduate Developers at ₹15.05 LPA, along with 16 summer intern selections at ₹75,000/month.",
+    title: "Barclays leads campus hiring with 42 total offers",
+    content: "12 candidates selected as Technology Graduate Developers at ₹15.05 LPA, 16 summer intern selections at ₹75,000/month, plus 14 additional offers from Barclays Hack-O-Hire.",
     companySlug: "barclays",
     logo: "/logos/barclays.png"
   },

@@ -21,10 +21,10 @@ export const payData = {
 
   // CTC Package Distribution Brackets
   brackets: [
-    { tier: "Super Dream (> ₹20 LPA)", count: 6, percentage: "3%", color: "var(--color-ppo)", description: "PhonePe SDE (₹33 LPA) & marquee product engineering roles" },
-    { tier: "Dream (₹14 – ₹20 LPA)", count: 67, percentage: "29%", color: "var(--color-fulltime)", description: "IDFC FIRST, Barclays, Mastercard, ISS/STOXX, WorkIndia, AuxoAI, UBS, Nomura, Futures First" },
-    { tier: "Core Tech (₹10 – ₹14 LPA)", count: 59, percentage: "26%", color: "var(--color-intern)", description: "HERE Technologies, Dolat Capital, IDfy, Capgemini, AspectRatio, InCred, InSync, Baker Hughes, Infosys, Colgate" },
-    { tier: "Standard (< ₹10 LPA)", count: 97, percentage: "42%", color: "var(--color-muted)", description: "GEP Worldwide, TransUnion, CarWale, Quantiphi, Wissen, Fractal, Zycus, KPMG, Neebal, Bootlabs, BNP Paribas, Revvity, Axis MF, JPMC Risk" }
+    { tier: "Super Dream (> ₹20 LPA)", count: 6, percentage: "2%", color: "var(--color-ppo)", description: "PhonePe SDE (₹33 LPA) & marquee product engineering roles" },
+    { tier: "Dream (₹14 – ₹20 LPA)", count: 81, percentage: "33%", color: "var(--color-fulltime)", description: "IDFC FIRST, Barclays, Mastercard, ISS/STOXX, WorkIndia, AuxoAI, UBS, Nomura, Futures First" },
+    { tier: "Core Tech (₹10 – ₹14 LPA)", count: 59, percentage: "24%", color: "var(--color-intern)", description: "HERE Technologies, Dolat Capital, IDfy, Capgemini, AspectRatio, InCred, InSync, Baker Hughes, Infosys, Colgate" },
+    { tier: "Standard (< ₹10 LPA)", count: 97, percentage: "40%", color: "var(--color-muted)", description: "GEP Worldwide, TransUnion, CarWale, Quantiphi, Wissen, Fractal, Zycus, KPMG, Neebal, Bootlabs, BNP Paribas, Revvity, Axis MF, JPMC Risk" }
   ],
 
   // Stipend Distribution Brackets
@@ -44,7 +44,7 @@ export const payData = {
     { name: "Edra Labs", pay: 16.5, type: "ppo", students: 1 },
     { name: "WorkIndia", pay: 16.0, type: "fulltime", students: 5 },
     { name: "Nomura (KakushIN)", pay: 15.7, type: "fulltime", students: 7 },
-    { name: "Barclays", pay: 15.05, type: "fulltime", students: 12 },
+    { name: "Barclays", pay: 15.05, type: "fulltime", students: 26 },
     { name: "ISS / STOXX", pay: 14.7, type: "fulltime", students: 15 },
     { name: "Mahindra Finance", pay: 14.0, type: "fulltime", students: 9 },
     { name: "Nomura", pay: 13.9, type: "fulltime", students: 1 },

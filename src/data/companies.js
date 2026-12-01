@@ -269,10 +269,10 @@ export const companies = [
     "logo": "/logos/barclays.png",
     "out": {
       "internships": 16,
-      "fulltimeOffers": 12,
+      "fulltimeOffers": 26,
       "ppo": 0,
-      "newHires": 12,
-      "students": 28
+      "newHires": 26,
+      "students": 42
     },
     "open": "CE, CSE, EXTC",
     "branches": "All branches open",
@@ -281,9 +281,9 @@ export const companies = [
     "boardsCriteria": "Standard SPIT eligibility",
     "first": "OA 9 Oct; PPT+interviews 15 Oct 2026",
     "last": "29 Jul 2025 (OA 27 Jul)",
-    "visitTimeline": "OA 9 Oct; PPT+interviews 15 Oct 2026 · 29 Jul 2025 (OA 27 Jul)",
-    "funnelRaw": "OA 130 -> Technical 30 -> Techno-HR 18 -> 12 offers | OA 128-149 -> Tech R1 38 -> Tech R2 19 -> 16 offers",
-    "status": "28 confirmed offers",
+    "visitTimeline": "OA 9 Oct; PPT+interviews 15 Oct 2026 · 29 Jul 2025 (OA 27 Jul) · Barclays Hack-O-Hire",
+    "funnelRaw": "OA 130 -> Technical 30 -> Techno-HR 18 -> 12 offers | OA 128-149 -> Tech R1 38 -> Tech R2 19 -> 16 offers | Barclays Hack-O-Hire -> 14 offers",
+    "status": "42 confirmed offers",
     "roles": [
       {
         "title": "Technology Graduate Developer",
@@ -342,9 +342,21 @@ export const companies = [
         ],
         "funnelRaw": "OA 128-149 -> Tech R1 38 -> Tech R2 19 -> 16 offers",
         "notes": "10 PDFs; 9 say 16 offers, 1 says 13 - used 16"
+      },
+      {
+        "title": "Technology Graduate Developer (Hack-O-Hire)",
+        "type": "fulltime",
+        "count": 14,
+        "ctc": "₹15.05 LPA",
+        "stipend": null,
+        "rawCompensation": "CTC 15.05 LPA (Hack-O-Hire)",
+        "visitDate": "Barclays Hack-O-Hire",
+        "funnel": [],
+        "funnelRaw": "Barclays Hack-O-Hire -> 14 offers",
+        "notes": "14 additional offers from Barclays Hack-O-Hire"
       }
     ],
-    "notes": "Single PDF · 10 PDFs; 9 say 16 offers, 1 says 13 - used 16",
+    "notes": "Single PDF · 10 PDFs; 9 say 16 offers, 1 says 13 - used 16 · +14 offers from Barclays Hack-O-Hire",
     "stages": [
       {
         "name": "Online Coding Assessment (OA)",

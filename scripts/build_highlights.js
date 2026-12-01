@@ -338,7 +338,7 @@ function generateHighlightsPage() {
 
   const html = pageTemplate({
     title: `Placement Stats · Sardar Patel Institute of Technology (SPIT) | Placed ’27`,
-    description: `Placement stats Sardar Patel Institute of Technology (SPIT): 50.2% placement rate, verified recruitment milestones, highest CTC records, department averages, median compensation benchmarks, and marquee recruiter offers.`,
+    description: `Placement stats Sardar Patel Institute of Technology (SPIT): ${siteConfig.stats.placementRate} placement rate, verified recruitment milestones, highest CTC records, department averages, median compensation benchmarks, and marquee recruiter offers.`,
     keywords: `placement stats sardar patel institute of technology, SPIT placement stats, sardar patel institute of technology placement data, SPIT placement statistics, SPIT highest package, SPIT average CTC, SPIT marquee offers`,
     activePath: '/stats/',
     content,

@@ -2,7 +2,7 @@
 // Compiled from recruitment drives with verified departmental selection author records
 
 export const branchSummary = {
-  "total": 268,
+  "total": 282,
   "knownTotal": 125,
   "totalBatchSize": 534,
   "overallAverageCTC": "₹14.27 LPA",

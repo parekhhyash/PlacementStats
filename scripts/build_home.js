@@ -750,7 +750,7 @@ function generateHomePage() {
               <img src="/logos/barclays.png" alt="Barclays" class="size-8 object-contain" />
               <div>
                 <h4 class="font-display font-medium text-fg">Barclays</h4>
-                <p class="text-[12px] text-muted">28 total offers · ₹15.05 LPA &amp; ₹75k/mo</p>
+                <p class="text-[12px] text-muted">42 total offers · ₹15.05 LPA &amp; ₹75k/mo</p>
               </div>
             </div>
             <div class="mt-3 flex gap-2">
@@ -1052,26 +1052,26 @@ function generateHomePage() {
         topHiringCompanies.innerHTML = \`
           <div class="rounded-xl border border-line bg-panel p-4 flex items-center justify-between">
             <div class="flex items-center gap-3">
-              <img src="/logos/jpmc.svg" alt="JPMC" class="size-6 object-contain" />
-              <span class="font-display font-medium text-fg">JPMorgan Chase & Co.</span>
-            </div>
-            <div class="flex items-center gap-4">
-              <div class="w-36 sm:w-64 h-2.5 bg-line rounded-full overflow-hidden">
-                <div class="h-full rounded-full" style="width: 100%; background: var(--color-ppo)"></div>
-              </div>
-              <span class="num text-[15px] font-semibold text-fg">31 offers</span>
-            </div>
-          </div>
-          <div class="rounded-xl border border-line bg-panel p-4 flex items-center justify-between">
-            <div class="flex items-center gap-3">
               <img src="/logos/barclays.png" alt="Barclays" class="size-6 object-contain" />
               <span class="font-display font-medium text-fg">Barclays</span>
             </div>
             <div class="flex items-center gap-4">
               <div class="w-36 sm:w-64 h-2.5 bg-line rounded-full overflow-hidden">
-                <div class="h-full rounded-full" style="width: 90%; background: var(--color-fulltime)"></div>
+                <div class="h-full rounded-full" style="width: 100%; background: var(--color-fulltime)"></div>
               </div>
-              <span class="num text-[15px] font-semibold text-fg">28 offers</span>
+              <span class="num text-[15px] font-semibold text-fg">42 offers</span>
+            </div>
+          </div>
+          <div class="rounded-xl border border-line bg-panel p-4 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+              <img src="/logos/jpmc.svg" alt="JPMC" class="size-6 object-contain" />
+              <span class="font-display font-medium text-fg">JPMorgan Chase & Co.</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-36 sm:w-64 h-2.5 bg-line rounded-full overflow-hidden">
+                <div class="h-full rounded-full" style="width: 74%; background: var(--color-ppo)"></div>
+              </div>
+              <span class="num text-[15px] font-semibold text-fg">31 offers</span>
             </div>
           </div>
           <div class="rounded-xl border border-line bg-panel p-4 flex items-center justify-between">
@@ -1081,7 +1081,7 @@ function generateHomePage() {
             </div>
             <div class="flex items-center gap-4">
               <div class="w-36 sm:w-64 h-2.5 bg-line rounded-full overflow-hidden">
-                <div class="h-full rounded-full" style="width: 48%; background: var(--color-fulltime)"></div>
+                <div class="h-full rounded-full" style="width: 36%; background: var(--color-fulltime)"></div>
               </div>
               <span class="num text-[15px] font-semibold text-fg">15 offers</span>
             </div>
@@ -1093,7 +1093,7 @@ function generateHomePage() {
             </div>
             <div class="flex items-center gap-4">
               <div class="w-36 sm:w-64 h-2.5 bg-line rounded-full overflow-hidden">
-                <div class="h-full rounded-full" style="width: 45%; background: var(--color-fulltime)"></div>
+                <div class="h-full rounded-full" style="width: 33%; background: var(--color-fulltime)"></div>
               </div>
               <span class="num text-[15px] font-semibold text-fg">14 offers</span>
             </div>
@@ -1105,7 +1105,7 @@ function generateHomePage() {
             </div>
             <div class="flex items-center gap-4">
               <div class="w-36 sm:w-64 h-2.5 bg-line rounded-full overflow-hidden">
-                <div class="h-full rounded-full" style="width: 32%; background: var(--color-fulltime)"></div>
+                <div class="h-full rounded-full" style="width: 24%; background: var(--color-fulltime)"></div>
               </div>
               <span class="num text-[15px] font-semibold text-fg">10 offers</span>
             </div>
