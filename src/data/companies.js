@@ -4151,14 +4151,25 @@ export function searchCompanies(query, role = 'all', branch = 'all', sort = 'pla
     return true;
   });
 
+  const isAmb = (c) => Boolean(c.isAmbiguous || c.slug === 'ambiguous');
+
   if (sort === 'placed') {
     filtered.sort((a, b) => b.out.students - a.out.students);
   } else if (sort === 'pay') {
-    filtered.sort((a, b) => b.payRank - a.payRank);
+    filtered.sort((a, b) => {
+      if (isAmb(a) !== isAmb(b)) return isAmb(a) ? 1 : -1;
+      return b.payRank - a.payRank;
+    });
   } else if (sort === 'name') {
-    filtered.sort((a, b) => a.name.localeCompare(b.name));
+    filtered.sort((a, b) => {
+      if (isAmb(a) !== isAmb(b)) return isAmb(a) ? 1 : -1;
+      return a.name.localeCompare(b.name);
+    });
   } else if (sort === 'latest') {
-    filtered.sort((a, b) => (b.last || '').localeCompare(a.last || ''));
+    filtered.sort((a, b) => {
+      if (isAmb(a) !== isAmb(b)) return isAmb(a) ? 1 : -1;
+      return (b.last || '').localeCompare(a.last || '');
+    });
   }
 
   return filtered;

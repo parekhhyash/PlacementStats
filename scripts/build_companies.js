@@ -732,14 +732,23 @@ function generateCompaniesPage() {
         return c.out?.students || (c.roles ? c.roles.reduce((a, r) => a + (r.count || 0), 0) : 0);
       }
 
+      const isAmb = (c) => Boolean(c.isAmbiguous || c.slug === 'ambiguous');
+
       if (sort === 'placed') {
         filtered.sort((a, b) => getCompanyTotalOffers(b) - getCompanyTotalOffers(a));
       } else if (sort === 'pay') {
-        filtered.sort((a, b) => getCompanySortPay(b) - getCompanySortPay(a));
+        filtered.sort((a, b) => {
+          if (isAmb(a) !== isAmb(b)) return isAmb(a) ? 1 : -1;
+          return getCompanySortPay(b) - getCompanySortPay(a);
+        });
       } else if (sort === 'name') {
-        filtered.sort((a, b) => a.name.localeCompare(b.name));
+        filtered.sort((a, b) => {
+          if (isAmb(a) !== isAmb(b)) return isAmb(a) ? 1 : -1;
+          return a.name.localeCompare(b.name);
+        });
       } else if (sort === 'latest') {
         filtered.sort((a, b) => {
+          if (isAmb(a) !== isAmb(b)) return isAmb(a) ? 1 : -1;
           const diff = parseCompanyVisitTimestamp(b) - parseCompanyVisitTimestamp(a);
           if (diff !== 0) return diff;
           return getCompanyTotalOffers(b) - getCompanyTotalOffers(a);
