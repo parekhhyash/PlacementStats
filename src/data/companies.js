@@ -2826,7 +2826,7 @@ export const companies = [
     "first": "No details available",
     "last": "No details available",
     "visitTimeline": "No details available",
-    "funnelRaw": "OA -> Technical Interview -> HR -> 3 offers",
+    "funnelRaw": "Hackathon -> 3 offers",
     "status": "3 confirmed offers (Intern + PPO)",
     "roles": [
       {
@@ -2837,29 +2837,12 @@ export const companies = [
         "stipend": null,
         "rawCompensation": "CTC ₹13.5 LPA",
         "visitDate": "No details available",
-        "funnel": [
-          {
-            "name": "Online Coding Assessment (OA)",
-            "count": 60
-          },
-          {
-            "name": "Technical Interview Round 1",
-            "count": 15
-          },
-          {
-            "name": "HR & Culture-Fit Interview",
-            "count": 6
-          },
-          {
-            "name": "Offers Extended",
-            "count": 3
-          }
-        ],
-        "funnelRaw": "OA -> Technical Interview -> HR -> 3 offers",
-        "notes": "3 confirmed selections (Internship + PPO pathway)"
+        "funnel": [],
+        "funnelRaw": "Hackathon -> 3 offers",
+        "notes": "3 confirmed selections via Hackathon (Internship + PPO pathway)"
       }
     ],
-    "notes": "3 confirmed offers (Internship + PPO pathway) verified from SPIT placement records.",
+    "notes": "3 confirmed offers via Hackathon (Internship + PPO pathway) verified from SPIT placement records.",
     "stages": []
   },
   {
@@ -3189,7 +3172,7 @@ export const companies = [
     "first": "No details available",
     "last": "No details available",
     "visitTimeline": "No details available",
-    "funnelRaw": "OA -> Technical Interview -> HR -> 1+ offers",
+    "funnelRaw": "",
     "status": "1+ confirmed offers",
     "roles": [
       {
@@ -3200,25 +3183,8 @@ export const companies = [
         "stipend": null,
         "rawCompensation": "CTC ₹9.5 LPA",
         "visitDate": "No details available",
-        "funnel": [
-          {
-            "name": "Online Coding Assessment (OA)",
-            "count": 60
-          },
-          {
-            "name": "Technical Interview Round",
-            "count": 15
-          },
-          {
-            "name": "HR & Culture-Fit Interview",
-            "count": 5
-          },
-          {
-            "name": "Offers Extended",
-            "count": 1
-          }
-        ],
-        "funnelRaw": "OA -> Technical Interview -> HR -> 1+ offers",
+        "funnel": [],
+        "funnelRaw": "",
         "notes": "1+ confirmed selections"
       }
     ],
