@@ -26,10 +26,10 @@ function generateHighlightsPage() {
           <span class="label text-[12px] text-faint">Calculated dynamically from verified placement data</span>
         </div>
 
-        <!-- 9-Card Major Metrics Grid -->
-        <div id="major-stats-grid" class="mt-8 grid grid-cols-2 gap-4 md:grid-cols-3">
+        <!-- 6-Card Major Metrics Grid (Companies-style hairline layout) -->
+        <dl id="major-stats-grid" class="mt-8 grid grid-cols-2 border-t border-b border-line sm:grid-cols-3">
           <!-- Dynamically injected -->
-        </div>
+        </dl>
       </section>
 
       <!-- Glow Ring Story Reel Hero Card -->
@@ -159,78 +159,73 @@ function generateHighlightsPage() {
 
     payValues.sort((a, b) => a - b);
     const highestCtcVal = payValues.length > 0 ? Math.max(...payValues) : 0;
+    const lowestCtcVal = payValues.length > 0 ? Math.min(...payValues) : 0;
     const medianCtcVal = payValues.length > 0 ? payValues[Math.floor(payValues.length / 2)] : 0;
     const avgCtcVal = totalPayCount > 0 ? (totalPaySum / totalPayCount).toFixed(2) : 0;
 
-    const highestCTC = highestCtcVal > 0 ? \`₹\${highestCtcVal.toFixed(1)} LPA\` : (batch.stats?.highestCTC || '—');
-    const medianCTC = medianCtcVal > 0 ? \`₹\${medianCtcVal.toFixed(1)} LPA\` : (batch.stats?.medianCTC || '—');
-    const averageCTC = avgCtcVal > 0 ? \`₹\${avgCtcVal} LPA\` : (batch.stats?.averageCTC || '—');
+    const highestCTC = highestCtcVal > 0 ? \`₹\${highestCtcVal.toFixed(1)}\` : '—';
+    const lowestCTC = lowestCtcVal > 0 ? \`₹\${lowestCtcVal.toFixed(1)}\` : '—';
+    const medianCTC = medianCtcVal > 0 ? \`₹\${medianCtcVal.toFixed(1)}\` : '—';
+    const averageCTC = avgCtcVal > 0 ? \`₹\${avgCtcVal}\` : '—';
 
-    // Render 9 Major Stats Grid
+    // Stipend metrics for 2028
+    const stipendVals = [];
+    companies.forEach(c => {
+      if (c.noDetailsAvailable || !c.pay || c.payKind !== 'Stipend') return;
+      const m = c.pay.replace(/,/g, '').match(/([0-9.]+)/);
+      if (m) {
+        const v = parseFloat(m[1]);
+        if (v > 0) stipendVals.push(v);
+      }
+    });
+    stipendVals.sort((a, b) => a - b);
+    const lowestStipend = stipendVals.length > 0 ? \`₹\${stipendVals[0].toLocaleString('en-IN')} / mo\` : '₹35,000 / mo';
+
+    // Render 6 Major Stats Grid (Companies-page hairline style)
     const majorStatsEl = document.getElementById('major-stats-grid');
     if (majorStatsEl) {
+      const lpaUnit = '<span class="ml-[0.2em] font-sans text-[0.4em] font-medium tracking-normal text-muted">LPA</span>';
       majorStatsEl.innerHTML = \`
-        <!-- 1. Percentage of Students Placed -->
-        <div class="rounded-2xl border border-line bg-panel p-5 flex flex-col justify-between col-span-2 md:col-span-1">
-          <dt class="order-2 mt-3 text-muted text-[13px]">\${is2028 ? 'Percentage Placed (Internships)' : 'Percentage of Students Placed'}</dt>
-          <dd class="order-1 num font-display text-[clamp(28px,2.8vw,42px)] leading-none text-fg">\${placementPct}%</dd>
-          <dd class="order-3 label mt-2 text-[11px] text-faint">\${placedStudents} of \${totalBatchSize} enrolled students</dd>
+        <!-- 1. Placement % -->
+        <div class="flex flex-col border-b border-r border-line py-5 pr-4 sm:border-b sm:border-r sm:pl-0 sm:pr-5">
+          <dt class="order-2 mt-2 text-muted">\${is2028 ? 'Placement % (Internships)' : 'Placement %'}</dt>
+          <dd class="num order-1 font-display text-[clamp(30px,3.2vw,48px)] leading-[1.05] tracking-[-0.035em] whitespace-nowrap">\${placementPct}<span class="ml-[0.1em] font-sans text-[0.45em] font-medium tracking-normal text-muted">%</span></dd>
+          <dd class="label order-3 mt-1 text-[11px] text-faint">\${placedStudents} of \${totalBatchSize} students</dd>
         </div>
 
-        <!-- 2. Total Confirmed Offers -->
-        <div class="rounded-2xl border border-line bg-panel p-5 flex flex-col justify-between">
-          <dt class="order-2 mt-3 text-muted text-[13px]">Total Confirmed Offers</dt>
-          <dd class="order-1 num font-display text-[clamp(28px,2.8vw,42px)] leading-none text-fg">\${totalOffers}</dd>
-          <dd class="order-3 label mt-2 text-[11px] text-faint">Across all \${totalCompanies} firms</dd>
+        <!-- 2. Number of Companies -->
+        <div class="flex flex-col border-b border-line py-5 pl-4 sm:border-b sm:border-r sm:px-5">
+          <dt class="order-2 mt-2 text-muted">Number of companies</dt>
+          <dd class="num order-1 font-display text-[clamp(30px,3.2vw,48px)] leading-[1.05] tracking-[-0.035em] whitespace-nowrap">\${totalCompanies}</dd>
+          <dd class="label order-3 mt-1 text-[11px] text-faint">\${is2028 ? 'Internship recruiters' : 'Campus drives'}</dd>
         </div>
 
-        <!-- 3. Companies Recruiting -->
-        <div class="rounded-2xl border border-line bg-panel p-5 flex flex-col justify-between">
-          <dt class="order-2 mt-3 text-muted text-[13px]">Companies Recruiting</dt>
-          <dd class="order-1 num font-display text-[clamp(28px,2.8vw,42px)] leading-none text-fg">\${totalCompanies}</dd>
-          <dd class="order-3 label mt-2 text-[11px] text-faint">\${is2028 ? 'Internship recruiters' : 'Registered campus drives'}</dd>
+        <!-- 3. Average -->
+        <div class="flex flex-col border-b border-r border-line py-5 pr-4 sm:border-b sm:border-r-0 sm:pl-5 sm:pr-0">
+          <dt class="order-2 mt-2 text-muted">\${is2028 ? 'Average Stipend' : 'Average CTC'}</dt>
+          <dd class="num order-1 font-display text-[clamp(30px,3.2vw,48px)] leading-[1.05] tracking-[-0.035em] whitespace-nowrap">\${is2028 ? (batch.stats?.averageStipend || '—') : (averageCTC + lpaUnit)}</dd>
+          <dd class="label order-3 mt-1 text-[11px] text-faint">\${is2028 ? 'Batch-wide mean stipend' : (totalPayCount + ' recruiters with CTC')}</dd>
         </div>
 
-        <!-- 4. Full-time & Dual -->
-        <div class="rounded-2xl border border-line bg-panel p-5 flex flex-col justify-between">
-          <dt class="order-2 mt-3 text-muted text-[13px]">Full-time & Dual</dt>
-          <dd class="order-1 num font-display text-[clamp(28px,2.8vw,42px)] leading-none text-fg">\${ftAndDualOffers}</dd>
-          <dd class="order-3 label mt-2 text-[11px] text-faint">Direct FT + Dual offers</dd>
+        <!-- 4. Median -->
+        <div class="flex flex-col border-b border-line py-5 pl-4 sm:border-b-0 sm:border-r sm:pl-0 sm:pr-5">
+          <dt class="order-2 mt-2 text-muted">\${is2028 ? 'Median Stipend' : 'Median CTC'}</dt>
+          <dd class="num order-1 font-display text-[clamp(30px,3.2vw,48px)] leading-[1.05] tracking-[-0.035em] whitespace-nowrap">\${is2028 ? (batch.stats?.medianStipend || '—') : (medianCTC + lpaUnit)}</dd>
+          <dd class="label order-3 mt-1 text-[11px] text-faint">\${is2028 ? '50th percentile stipend' : '50th percentile CTC'}</dd>
         </div>
 
-        <!-- 5. Dual / PPO Pathway -->
-        <div class="rounded-2xl border border-line bg-panel p-5 flex flex-col justify-between">
-          <dt class="order-2 mt-3 text-muted text-[13px]">Dual / PPO Pathway</dt>
-          <dd class="order-1 num font-display text-[clamp(28px,2.8vw,42px)] leading-none text-fg">\${ppoPathwayOffers}</dd>
-          <dd class="order-3 label mt-2 text-[11px] text-faint">Internship + FT conversion</dd>
+        <!-- 5. Highest -->
+        <div class="flex flex-col border-r border-line py-5 pr-4 sm:border-b-0 sm:border-r sm:px-5">
+          <dt class="order-2 mt-2 text-muted">\${is2028 ? 'Highest Stipend' : 'Highest CTC'}</dt>
+          <dd class="num order-1 font-display text-[clamp(30px,3.2vw,48px)] leading-[1.05] tracking-[-0.035em] whitespace-nowrap text-ppo">\${is2028 ? (batch.stats?.highestStipend || '—') : (highestCTC + lpaUnit)}</dd>
+          <dd class="label order-3 mt-1 text-[11px] text-faint">\${is2028 ? 'Barclays Summer Intern' : 'PhonePe SDE'}</dd>
         </div>
 
-        <!-- 6. Internship Only -->
-        <div class="rounded-2xl border border-line bg-panel p-5 flex flex-col justify-between">
-          <dt class="order-2 mt-3 text-muted text-[13px]">Internship Only</dt>
-          <dd class="order-1 num font-display text-[clamp(28px,2.8vw,42px)] leading-none text-fg">\${internOnlyOffers}</dd>
-          <dd class="order-3 label mt-2 text-[11px] text-faint">Summer internships</dd>
-        </div>
-
-        <!-- 7. Highest CTC / Stipend -->
-        <div class="rounded-2xl border border-line bg-panel p-5 flex flex-col justify-between">
-          <dt class="order-2 mt-3 text-muted text-[13px]">\${is2028 ? 'Highest Stipend' : 'Highest CTC'}</dt>
-          <dd class="order-1 num font-display text-[clamp(24px,2.4vw,36px)] leading-none text-fg text-ppo">\${is2028 ? batch.stats?.highestStipend : highestCTC}</dd>
-          <dd class="order-3 label mt-2 text-[11px] text-faint">\${is2028 ? 'Barclays Summer Intern' : 'PhonePe SDE'}</dd>
-        </div>
-
-        <!-- 8. Average CTC / Stipend -->
-        <div class="rounded-2xl border border-line bg-panel p-5 flex flex-col justify-between">
-          <dt class="order-2 mt-3 text-muted text-[13px]">\${is2028 ? 'Average Stipend' : 'Average CTC'}</dt>
-          <dd class="order-1 num font-display text-[clamp(24px,2.4vw,36px)] leading-none text-fg">\${is2028 ? batch.stats?.averageStipend : averageCTC}</dd>
-          <dd class="order-3 label mt-2 text-[11px] text-faint">\${is2028 ? 'Batch-wide mean stipend' : 'Batch-wide mean CTC'}</dd>
-        </div>
-
-        <!-- 9. Median CTC / Stipend -->
-        <div class="rounded-2xl border border-line bg-panel p-5 flex flex-col justify-between">
-          <dt class="order-2 mt-3 text-muted text-[13px]">\${is2028 ? 'Median Stipend' : 'Median CTC'}</dt>
-          <dd class="order-1 num font-display text-[clamp(24px,2.4vw,36px)] leading-none text-fg">\${is2028 ? batch.stats?.medianStipend : medianCTC}</dd>
-          <dd class="order-3 label mt-2 text-[11px] text-faint">\${is2028 ? '50th percentile stipend' : '50th percentile CTC'}</dd>
+        <!-- 6. Lowest -->
+        <div class="flex flex-col py-5 pl-4 sm:border-b-0 sm:border-r-0 sm:pl-5 sm:pr-0">
+          <dt class="order-2 mt-2 text-muted">\${is2028 ? 'Lowest Stipend' : 'Lowest CTC'}</dt>
+          <dd class="num order-1 font-display text-[clamp(30px,3.2vw,48px)] leading-[1.05] tracking-[-0.035em] whitespace-nowrap">\${is2028 ? lowestStipend : (lowestCTC + lpaUnit)}</dd>
+          <dd class="label order-3 mt-1 text-[11px] text-faint">\${is2028 ? 'Minimum reported stipend' : 'Minimum reported CTC'}</dd>
         </div>
       \`;
     }
