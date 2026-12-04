@@ -16,8 +16,24 @@ function generateHighlightsPage() {
     </section>
 
     <div class="wrap">
+      <!-- Section 01: All Major Stats (Dynamically Computed from Database) -->
+      <section class="mt-4">
+        <div class="border-t border-line pt-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+          <div>
+            <p class="label text-faint">01 — Core Analytics</p>
+            <h2 class="display-m mt-3">Major Season Statistics</h2>
+          </div>
+          <span class="label text-[12px] text-faint">Calculated dynamically from verified placement data</span>
+        </div>
+
+        <!-- 9-Card Major Metrics Grid -->
+        <div id="major-stats-grid" class="mt-8 grid grid-cols-2 gap-4 md:grid-cols-3">
+          <!-- Dynamically injected -->
+        </div>
+      </section>
+
       <!-- Glow Ring Story Reel Hero Card -->
-      <section class="glow-ring rounded-[28px] p-px mb-14">
+      <section class="glow-ring rounded-[28px] p-px mt-16">
         <div class="relative overflow-hidden rounded-[27px] bg-bg p-6 sm:p-10">
           <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-4">
             <div>
@@ -30,22 +46,6 @@ function generateHighlightsPage() {
           <div id="highlights-featured-cards" class="mt-8 grid gap-4 sm:grid-cols-3 border-t border-line pt-8">
             <!-- Rendered dynamically -->
           </div>
-        </div>
-      </section>
-
-      <!-- Section 01: All Major Stats (Dynamically Computed from Database) -->
-      <section class="mt-14">
-        <div class="border-t border-line pt-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
-          <div>
-            <p class="label text-faint">01 — Core Analytics</p>
-            <h2 class="display-m mt-3">Major Season Statistics</h2>
-          </div>
-          <span class="label text-[12px] text-faint">Calculated dynamically from verified placement data</span>
-        </div>
-
-        <!-- 9-Card Major Metrics Grid -->
-        <div id="major-stats-grid" class="mt-8 grid grid-cols-2 gap-4 md:grid-cols-3">
-          <!-- Dynamically injected -->
         </div>
       </section>
 
@@ -272,8 +272,8 @@ function generateHighlightsPage() {
           </div>
           <div class="rounded-2xl border border-line bg-bg/50 p-4">
             <span class="label text-[11px] text-faint">Largest Cohort</span>
-            <p class="font-display text-[18px] text-fg mt-1">31 Selections</p>
-            <p class="text-[12px] text-muted mt-1">JPMC (CIB, Risk, CADP)</p>
+            <p class="font-display text-[18px] text-fg mt-1">42 Selections</p>
+            <p class="text-[12px] text-muted mt-1">Barclays (Grad, Intern & Hack-O-Hire)</p>
           </div>
           <div class="rounded-2xl border border-line bg-bg/50 p-4">
             <span class="label text-[11px] text-faint">Top Stipend</span>
