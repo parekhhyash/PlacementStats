@@ -802,17 +802,17 @@ function generateHomePage() {
       } else {
         timelineContainer.innerHTML = \`
           <div class="flex items-center justify-between pb-4 border-b border-line text-[13px] text-faint">
-            <span>Drives by month: Jun – Oct 2026</span>
+            <span>Drives by month: Jun – Dec 2026</span>
             <span class="flex items-center gap-4">
               <span class="flex items-center gap-1.5"><i class="dot" style="background:var(--color-intern)"></i>Internships</span>
               <span class="flex items-center gap-1.5"><i class="dot" style="background:var(--color-fulltime)"></i>Full-time</span>
               <span class="flex items-center gap-1.5"><i class="dot" style="background:var(--color-ppo)"></i>PPO</span>
             </span>
           </div>
-          <div class="mt-6 grid grid-cols-5 gap-4 items-end h-[180px] pt-4">
+          <div class="mt-6 grid grid-cols-7 gap-2 sm:gap-4 items-end h-[180px] pt-4">
             <div class="flex flex-col items-center gap-2 h-full justify-end">
               <span class="num text-[13px] text-fg font-medium">2</span>
-              <div class="w-full max-w-[50px] bg-line rounded-t-lg overflow-hidden flex flex-col justify-end" style="height: 18%;">
+              <div class="w-full max-w-[50px] bg-line rounded-t-lg overflow-hidden flex flex-col justify-end" style="height: 17%;">
                 <div style="height: 50%; background: var(--color-intern)"></div>
                 <div style="height: 50%; background: var(--color-fulltime)"></div>
               </div>
@@ -820,35 +820,49 @@ function generateHomePage() {
             </div>
             <div class="flex flex-col items-center gap-2 h-full justify-end">
               <span class="num text-[13px] text-fg font-medium">11</span>
-              <div class="w-full max-w-[50px] bg-line rounded-t-lg overflow-hidden flex flex-col justify-end" style="height: 100%;">
+              <div class="w-full max-w-[50px] bg-line rounded-t-lg overflow-hidden flex flex-col justify-end" style="height: 92%;">
                 <div style="height: 45%; background: var(--color-intern)"></div>
                 <div style="height: 55%; background: var(--color-fulltime)"></div>
               </div>
-              <span class="label text-[11px] text-fg font-medium">Jul '26 (Peak)</span>
+              <span class="label text-[11px] text-muted">Jul '26</span>
             </div>
             <div class="flex flex-col items-center gap-2 h-full justify-end">
               <span class="num text-[13px] text-fg font-medium">6</span>
-              <div class="w-full max-w-[50px] bg-line rounded-t-lg overflow-hidden flex flex-col justify-end" style="height: 55%;">
+              <div class="w-full max-w-[50px] bg-line rounded-t-lg overflow-hidden flex flex-col justify-end" style="height: 50%;">
                 <div style="height: 50%; background: var(--color-intern)"></div>
                 <div style="height: 50%; background: var(--color-fulltime)"></div>
               </div>
               <span class="label text-[11px] text-muted">Aug '26</span>
             </div>
             <div class="flex flex-col items-center gap-2 h-full justify-end">
-              <span class="num text-[13px] text-fg font-medium">5</span>
-              <div class="w-full max-w-[50px] bg-line rounded-t-lg overflow-hidden flex flex-col justify-end" style="height: 45%;">
-                <div style="height: 40%; background: var(--color-intern)"></div>
-                <div style="height: 60%; background: var(--color-fulltime)"></div>
+              <span class="num text-[13px] text-fg font-medium">7</span>
+              <div class="w-full max-w-[50px] bg-line rounded-t-lg overflow-hidden flex flex-col justify-end" style="height: 58%;">
+                <div style="height: 29%; background: var(--color-intern)"></div>
+                <div style="height: 71%; background: var(--color-fulltime)"></div>
               </div>
               <span class="label text-[11px] text-muted">Sep '26</span>
             </div>
             <div class="flex flex-col items-center gap-2 h-full justify-end">
-              <span class="num text-[13px] text-fg font-medium">8</span>
-              <div class="w-full max-w-[50px] bg-line rounded-t-lg overflow-hidden flex flex-col justify-end" style="height: 73%;">
-                <div style="height: 25%; background: var(--color-intern)"></div>
-                <div style="height: 75%; background: var(--color-fulltime)"></div>
+              <span class="num text-[13px] text-fg font-medium">12</span>
+              <div class="w-full max-w-[50px] bg-line rounded-t-lg overflow-hidden flex flex-col justify-end" style="height: 100%;">
+                <div style="height: 17%; background: var(--color-intern)"></div>
+                <div style="height: 83%; background: var(--color-fulltime)"></div>
               </div>
-              <span class="label text-[11px] text-muted">Oct '26</span>
+              <span class="label text-[11px] text-fg font-medium">Oct '26</span>
+            </div>
+            <div class="flex flex-col items-center gap-2 h-full justify-end">
+              <span class="num text-[13px] text-fg font-medium">2</span>
+              <div class="w-full max-w-[50px] bg-line rounded-t-lg overflow-hidden flex flex-col justify-end" style="height: 17%;">
+                <div style="height: 100%; background: var(--color-fulltime)"></div>
+              </div>
+              <span class="label text-[11px] text-muted">Nov '26</span>
+            </div>
+            <div class="flex flex-col items-center gap-2 h-full justify-end">
+              <span class="num text-[13px] text-fg font-medium">5</span>
+              <div class="w-full max-w-[50px] bg-line rounded-t-lg overflow-hidden flex flex-col justify-end" style="height: 42%;">
+                <div style="height: 100%; background: var(--color-fulltime)"></div>
+              </div>
+              <span class="label text-[11px] text-muted">Dec '26</span>
             </div>
           </div>
         \`;

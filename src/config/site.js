@@ -29,15 +29,15 @@ export const siteConfig = {
   // Status banner
   statusBadge: "Placements in progress",
   isActiveSeason: true,
-  lastUpdatedDate: "November 2026",
+  lastUpdatedDate: "December 2026",
 
   // Top summary headline stats from SPIT 2027 classified data
   stats: {
     totalCompanies: companies.length,
     studentsPlaced: companies.reduce((sum, c) => sum + (c.out?.students || 0), 0),
     totalBatchSize: 534, // 2023-24 admission batch: CE (266) + CSE (137) + EXTC (131) = 534 students
-    placementRate: "52.8%",
-    fulltimeOffersCount: 154,
+    placementRate: "56.6%",
+    fulltimeOffersCount: 174,
     internshipsCount: 114,
     ppoCount: 72,
     highestCTC: "₹33.0 LPA",
@@ -46,7 +46,7 @@ export const siteConfig = {
     highestStipend: "₹1,60,000 / mo",
     medianStipend: "₹40,000 / mo",
     averageStipend: "₹53,600 / mo",
-    drivesCount: 48,
+    drivesCount: 53,
     busiestMonth: "Jul 2026"
   },
 

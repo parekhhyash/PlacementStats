@@ -2,7 +2,7 @@
 // Compiled from recruitment drives with verified departmental selection author records
 
 export const branchSummary = {
-  "total": 282,
+  "total": 302,
   "knownTotal": 125,
   "totalBatchSize": 534,
   "overallAverageCTC": "₹14.27 LPA",
@@ -653,8 +653,8 @@ export const companyBranchDistribution = [
     "extc": 0,
     "cse": 0,
     "ce": 0,
-    "unknown": 25,
-    "total": 25,
+    "unknown": 45,
+    "total": 45,
     "notes": "Anonymous / unassigned selections pending firm & department attribution"
   }
 ];

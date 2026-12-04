@@ -64,8 +64,8 @@ export const recapData = {
       title: "SPIT 2027 Season Highlights",
       subtitle: "Sardar Patel Institute of Technology",
       badge: "Overview",
-      stat: "282 Offers",
-      text: "Placement season for SPIT's Class of 2027 records 282 confirmed selections across 48 premier multinationals and engineering leaders.",
+      stat: "302 Offers",
+      text: "Placement season for SPIT's Class of 2027 records 302 confirmed selections across 53 premier multinationals and engineering leaders.",
       color: "var(--color-intern)"
     },
     {

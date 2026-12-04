@@ -379,7 +379,7 @@ export const companies = [
   {
     "slug": "ambiguous",
     "name": "Ambiguous",
-    "subtext": "BNP Paribas, Dolat Capital, Versor, Kelp Global, LogiNext, Nxpec Technologies, KPMG, IDfy, HSBC, Bootlabs, Zycus, Mastercard, CarWale, Fractal",
+    "subtext": "BNP Paribas, Dolat Capital, Versor, Kelp Global, LogiNext, Nxpec Technologies, KPMG, IDfy, HSBC, Bootlabs, Zycus, Mastercard, CarWale, Fractal, Zenom AI, ICICI Lombard, ION Group, DAR AI, Axe Finance",
     "offers": [
       "fulltime"
     ],
@@ -394,10 +394,10 @@ export const companies = [
     "isAmbiguous": true,
     "out": {
       "internships": 0,
-      "fulltimeOffers": 25,
+      "fulltimeOffers": 45,
       "ppo": 0,
-      "newHires": 25,
-      "students": 25
+      "newHires": 45,
+      "students": 45
     },
     "open": "CE, CSE, EXTC",
     "branches": "All branches open",
@@ -405,23 +405,23 @@ export const companies = [
     "cgpaCriteria": "Various criteria",
     "boardsCriteria": "Various criteria",
     "first": "Oct 2026",
-    "last": "Oct 2026",
+    "last": "Dec 2026",
     "visitTimeline": "Recruitment drives across unclassified companies",
-    "funnelRaw": "Estimated ~25 total offers across unclassified recruiters",
-    "status": "25 estimated offers",
+    "funnelRaw": "Estimated ~45 total offers across unclassified recruiters",
+    "status": "45 estimated offers",
     "roles": [
       {
         "title": "Unclassified Selections",
         "type": "fulltime",
-        "count": 25,
+        "count": 45,
         "ctc": "Unspecified",
         "stipend": null,
         "rawCompensation": "Across unclassified recruiters",
-        "visitDate": "Oct 2026",
-        "notes": "Estimated 25 total hires across BNP Paribas, Dolat Capital, Versor, Kelp Global, LogiNext, Nxpec Technologies, KPMG, IDfy, HSBC, Bootlabs, Zycus, Mastercard, CarWale, Fractal."
+        "visitDate": "Dec 2026",
+        "notes": "Estimated 45 total hires across BNP Paribas, Dolat Capital, Versor, Kelp Global, LogiNext, Nxpec Technologies, KPMG, IDfy, HSBC, Bootlabs, Zycus, Mastercard, CarWale, Fractal, Zenom AI, ICICI Lombard, ION Group, DAR AI, Axe Finance."
       }
     ],
-    "notes": "Companies included: BNP Paribas, Dolat Capital, Versor, Kelp Global, LogiNext, Nxpec Technologies, KPMG, IDfy, HSBC, Bootlabs, Zycus, Mastercard, CarWale, Fractal."
+    "notes": "Companies included: BNP Paribas, Dolat Capital, Versor, Kelp Global, LogiNext, Nxpec Technologies, KPMG, IDfy, HSBC, Bootlabs, Zycus, Mastercard, CarWale, Fractal, Zenom AI, ICICI Lombard, ION Group, DAR AI, Axe Finance."
   },
   {
     "slug": "ubs",
@@ -3908,6 +3908,226 @@ export const companies = [
       }
     ],
     "notes": "Campus recruitment drive in Nov 2026 with ₹5 LPA CTC."
+  },
+  {
+    "slug": "zenom-ai",
+    "name": "Zenom AI",
+    "offers": [
+      "internship",
+      "fulltime"
+    ],
+    "seasons": [
+      "TE",
+      "BE"
+    ],
+    "pay": "No details available",
+    "payKind": "CTC",
+    "payRank": 0,
+    "dream": false,
+    "logo": "/logos/zenom-ai.svg",
+    "noDetailsAvailable": true,
+    "out": {
+      "internships": 0,
+      "fulltimeOffers": 0,
+      "ppo": 0,
+      "newHires": 0,
+      "students": 0
+    },
+    "open": "CE, CSE, EXTC",
+    "branches": "All branches open",
+    "cgpa": null,
+    "cgpaCriteria": "No details available",
+    "boardsCriteria": "No details available",
+    "first": "Dec 2026",
+    "last": "Dec 2026",
+    "visitTimeline": "Dec 2026",
+    "funnelRaw": "No details available",
+    "status": "No details available",
+    "roles": [],
+    "notes": "Campus recruitment drive in Dec 2026. No details available yet. Submit data if you have it."
+  },
+  {
+    "slug": "icici-lombard",
+    "name": "ICICI Lombard",
+    "offers": [
+      "fulltime"
+    ],
+    "seasons": [
+      "BE"
+    ],
+    "pay": "₹8.5 LPA",
+    "payKind": "CTC",
+    "payRank": 850,
+    "dream": false,
+    "logo": "/logos/icici-lombard.svg",
+    "noDetailsAvailable": false,
+    "out": {
+      "internships": 0,
+      "fulltimeOffers": 0,
+      "ppo": 0,
+      "newHires": 0,
+      "students": 0
+    },
+    "open": "CE, CSE, EXTC",
+    "branches": "All branches open",
+    "cgpa": null,
+    "cgpaCriteria": "No specific CGPA criteria stated",
+    "boardsCriteria": "Standard eligibility",
+    "first": "Dec 2026",
+    "last": "Dec 2026",
+    "visitTimeline": "Dec 2026",
+    "funnelRaw": "Campus recruitment drive in Dec 2026",
+    "status": "Campus recruitment drive in Dec 2026 (₹8.5 LPA)",
+    "roles": [
+      {
+        "title": "Graduate Engineer Trainee / Analyst",
+        "type": "fulltime",
+        "count": 0,
+        "ctc": "₹8.5 LPA",
+        "stipend": null,
+        "rawCompensation": "CTC ₹8.5 LPA",
+        "visitDate": "Dec 2026",
+        "funnel": [],
+        "funnelRaw": "Campus recruitment drive in Dec 2026",
+        "notes": "₹8.5 LPA CTC"
+      }
+    ],
+    "notes": "Campus recruitment drive in Dec 2026 with ₹8.5 LPA CTC."
+  },
+  {
+    "slug": "ion-group",
+    "name": "ION Group",
+    "offers": [
+      "fulltime"
+    ],
+    "seasons": [
+      "BE"
+    ],
+    "pay": "₹17.3 LPA",
+    "payKind": "CTC",
+    "payRank": 1730,
+    "dream": true,
+    "logo": "/logos/ion-group.svg",
+    "noDetailsAvailable": false,
+    "out": {
+      "internships": 0,
+      "fulltimeOffers": 0,
+      "ppo": 0,
+      "newHires": 0,
+      "students": 0
+    },
+    "open": "CE, CSE, EXTC",
+    "branches": "All branches open",
+    "cgpa": null,
+    "cgpaCriteria": "No specific CGPA criteria stated",
+    "boardsCriteria": "Standard eligibility",
+    "first": "Dec 2026",
+    "last": "Dec 2026",
+    "visitTimeline": "Dec 2026",
+    "funnelRaw": "Campus recruitment drive in Dec 2026",
+    "status": "Campus recruitment drive in Dec 2026 (₹17.3 LPA)",
+    "roles": [
+      {
+        "title": "Software Developer / Technical Analyst",
+        "type": "fulltime",
+        "count": 0,
+        "ctc": "₹17.3 LPA",
+        "stipend": null,
+        "rawCompensation": "CTC ₹17.3 LPA",
+        "visitDate": "Dec 2026",
+        "funnel": [],
+        "funnelRaw": "Campus recruitment drive in Dec 2026",
+        "notes": "₹17.3 LPA CTC"
+      }
+    ],
+    "notes": "Campus recruitment drive in Dec 2026 with ₹17.3 LPA CTC."
+  },
+  {
+    "slug": "dar-ai",
+    "name": "DAR AI",
+    "offers": [
+      "internship",
+      "fulltime"
+    ],
+    "seasons": [
+      "TE",
+      "BE"
+    ],
+    "pay": "No details available",
+    "payKind": "CTC",
+    "payRank": 0,
+    "dream": false,
+    "logo": "/logos/dar-ai.svg",
+    "noDetailsAvailable": true,
+    "out": {
+      "internships": 0,
+      "fulltimeOffers": 0,
+      "ppo": 0,
+      "newHires": 0,
+      "students": 0
+    },
+    "open": "CE, CSE, EXTC",
+    "branches": "All branches open",
+    "cgpa": null,
+    "cgpaCriteria": "No details available",
+    "boardsCriteria": "No details available",
+    "first": "Dec 2026",
+    "last": "Dec 2026",
+    "visitTimeline": "Dec 2026",
+    "funnelRaw": "No details available",
+    "status": "No details available",
+    "roles": [],
+    "notes": "Campus recruitment drive in Dec 2026. No details available yet. Submit data if you have it."
+  },
+  {
+    "slug": "axe-finance",
+    "name": "Axe Finance",
+    "offers": [
+      "fulltime"
+    ],
+    "seasons": [
+      "BE"
+    ],
+    "pay": "₹6 – ₹8 LPA",
+    "payKind": "CTC",
+    "payRank": 700,
+    "dream": false,
+    "logo": "/logos/axe-finance.svg",
+    "noDetailsAvailable": false,
+    "out": {
+      "internships": 0,
+      "fulltimeOffers": 0,
+      "ppo": 0,
+      "newHires": 0,
+      "students": 0
+    },
+    "open": "CE, CSE, EXTC",
+    "branches": "All branches open",
+    "cgpa": null,
+    "cgpaCriteria": "No specific CGPA criteria stated",
+    "boardsCriteria": "Standard eligibility",
+    "first": "Dec 2026",
+    "last": "Dec 2026",
+    "visitTimeline": "Dec 2026",
+    "funnelRaw": "Campus recruitment drive in Dec 2026",
+    "status": "Campus recruitment drive (₹6 – ₹8 LPA · from AmbitionBox)",
+    "roles": [
+      {
+        "title": "Software Engineer / Associate",
+        "type": "fulltime",
+        "count": 0,
+        "ctc": "₹6 – ₹8 LPA",
+        "stipend": null,
+        "rawCompensation": "CTC ₹6 – ₹8 LPA (from AmbitionBox)",
+        "visitDate": "Dec 2026",
+        "funnel": [],
+        "funnelRaw": "Campus recruitment drive in Dec 2026",
+        "notes": "CTC ₹6 – ₹8 LPA from AmbitionBox",
+        "paySubtext": "from AmbitionBox"
+      }
+    ],
+    "notes": "Campus recruitment drive in Dec 2026 with ₹6 – ₹8 LPA CTC (source: AmbitionBox).",
+    "paySubtext": "from AmbitionBox"
   }
 ];
 

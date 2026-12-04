@@ -4,7 +4,7 @@
 export const timelineData = {
   summary: {
     internshipDrives: 15,
-    finalYearDrives: 33,
+    finalYearDrives: 38,
     busiestMonth: "Oct 2026 (12 drives)"
   },
 
@@ -15,11 +15,83 @@ export const timelineData = {
     { label: "Aug '26", count: 6, intern: 3, fulltime: 3, ppo: 2 },
     { label: "Sep '26", count: 7, intern: 2, fulltime: 5, ppo: 1 },
     { label: "Oct '26", count: 12, intern: 2, fulltime: 10, ppo: 2 },
-    { label: "Nov '26", count: 2, intern: 0, fulltime: 2, ppo: 0 }
+    { label: "Nov '26", count: 2, intern: 0, fulltime: 2, ppo: 0 },
+    { label: "Dec '26", count: 5, intern: 0, fulltime: 5, ppo: 0 }
   ],
 
   // All drive events from SPIT Classified CSV sorted chronologically
   events: [
+    // --- December 2026 ---
+    {
+      date: "04 Dec 2026",
+      displayDate: "Dec 2026",
+      monthGroup: "Dec 2026",
+      timestamp: 1796342400000,
+      company: "ION Group",
+      slug: "ion-group",
+      type: "fulltime",
+      typeLabel: "Placement Only",
+      role: "Software Developer / Technical Analyst",
+      offers: 0,
+      pay: "CTC 17.3 LPA",
+      status: "Drive announced (₹17.3 LPA)"
+    },
+    {
+      date: "04 Dec 2026",
+      displayDate: "Dec 2026",
+      monthGroup: "Dec 2026",
+      timestamp: 1796342400000,
+      company: "ICICI Lombard",
+      slug: "icici-lombard",
+      type: "fulltime",
+      typeLabel: "Placement Only",
+      role: "Graduate Engineer Trainee / Analyst",
+      offers: 0,
+      pay: "CTC 8.5 LPA",
+      status: "Drive announced (₹8.5 LPA)"
+    },
+    {
+      date: "04 Dec 2026",
+      displayDate: "Dec 2026",
+      monthGroup: "Dec 2026",
+      timestamp: 1796342400000,
+      company: "Axe Finance",
+      slug: "axe-finance",
+      type: "fulltime",
+      typeLabel: "Placement Only",
+      role: "Software Engineer / Associate",
+      offers: 0,
+      pay: "CTC 6 – 8 LPA (from AmbitionBox)",
+      status: "Drive announced (₹6 – ₹8 LPA · from AmbitionBox)"
+    },
+    {
+      date: "04 Dec 2026",
+      displayDate: "Dec 2026",
+      monthGroup: "Dec 2026",
+      timestamp: 1796342400000,
+      company: "Zenom AI",
+      slug: "zenom-ai",
+      type: "fulltime",
+      typeLabel: "Placement Only",
+      role: "Campus Drive",
+      offers: 0,
+      pay: "No details available",
+      status: "Drive in Dec 2026"
+    },
+    {
+      date: "04 Dec 2026",
+      displayDate: "Dec 2026",
+      monthGroup: "Dec 2026",
+      timestamp: 1796342400000,
+      company: "DAR AI",
+      slug: "dar-ai",
+      type: "fulltime",
+      typeLabel: "Placement Only",
+      role: "Campus Drive",
+      offers: 0,
+      pay: "No details available",
+      status: "Drive in Dec 2026"
+    },
     // --- November 2026 ---
     {
       date: "12 Nov 2026",
