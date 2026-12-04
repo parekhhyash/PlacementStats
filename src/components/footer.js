@@ -96,7 +96,6 @@ export function renderFooter() {
           <a class="label text-[12px] text-faint transition-colors hover:text-intern font-mono" href="/admin/">Admin</a>
           <span class="label text-[12px] text-faint">${siteConfig.collegeName} · ${siteConfig.batchLabel}</span>
         </div>
-        <p class="label text-[11px] text-faint">Data maintained for student community awareness</p>
       </div>
     </footer>
   `;

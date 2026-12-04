@@ -26,7 +26,7 @@ export function renderHeader(activePath = '/') {
           <line x1="12" y1="17" x2="12.01" y2="17"/>
         </svg>
         <span>
-          This is not an official website. The data might be incorrect. Report or submit data at <a href="/corrections/" class="text-fg font-semibold underline underline-offset-2 hover:text-intern transition-colors">/corrections/ →</a>
+          Some data might be incorrect. Report or submit data at <a href="/corrections/" class="text-fg font-semibold underline underline-offset-2 hover:text-intern transition-colors">/corrections/ →</a>
         </span>
       </div>
       <button id="btn-dismiss-disclaimer" type="button" aria-label="Dismiss disclaimer" style="position: absolute; right: 16px; top: 50%; transform: translateY(-50%); display: flex; align-items: center; justify-content: center; padding: 6px; cursor: pointer; background: transparent; border: none; border-radius: 4px;" class="text-muted/70 hover:text-fg hover:bg-line/40 transition-colors">
